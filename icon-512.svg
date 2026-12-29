@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" rx="96" fill="#0B1F3A"/>
+  <rect x="40" y="40" width="432" height="432" rx="64" fill="none" stroke="#1D4ED8" stroke-width="8" opacity="0.65"/>
+  <path d="M120 356 L120 256 M200 356 L200 196 M280 356 L280 236 M360 356 L360 138" stroke="#38BDF8" stroke-width="36" stroke-linecap="round"/>
+  <path d="M108 206 L204 146 L284 178 L390 102" fill="none" stroke="#FFFFFF" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="390" cy="102" r="18" fill="#38BDF8"/>
+  <text x="256" y="438" text-anchor="middle" fill="#E2E8F0" font-family="system-ui, -apple-system, sans-serif" font-size="48" font-weight="700" letter-spacing="8">GBI ACADEMY</text>
+</svg>
